@@ -1,7 +1,7 @@
 <h1 align="center">Galaxy on Fire 3D · Android</h1>
 
 <p align="center">
-  The classic iPhone space shooter, running natively on Android phones and tablets.
+  The classic iPhone space shooter, running natively on Android phones, tablets and Android TV.
 </p>
 
 <p align="center">
@@ -49,10 +49,16 @@ Features
 - Screenshots with a controller shortcut.
 - Works on devices that only run 64-bit apps, such as recent Samsung and Pixel phones.
 
+### Android TV
+- Shows up on the TV home screen with its own banner and is played with a controller.
+- The HUD, the radar frame and the menu buttons are kept away from the screen edges, so TVs that crop the picture
+  don't hide them. The background still fills the whole screen. See `margem` under [Settings](#settings).
+- Holding **Select** for 2 seconds opens the settings screen.
+
 Requirements
 ----------------
 
-- Android 8.0 or newer, ARM device (32 or 64 bits).
+- Android 8.0 or newer, ARM device (32 or 64 bits), or Android TV 8.0 or newer.
 - About 60 MB of free space for the IPA and the extracted game.
 - Your own copy of the game: the iPhone/iPod **`.ipa`** of Galaxy on Fire 3D, version **1.1.5** or **1.1.6**, decrypted.
 
@@ -69,7 +75,7 @@ Installation
 Settings
 ----------------
 
-**Long-press the app icon → Settings.**
+**Long-press the app icon → Settings**, or hold **Select** on the controller for 2 seconds.
 
 | Option | What it does |
 |---|---|
@@ -78,6 +84,11 @@ Settings
 | Map buttons | Shows the connected controller; press a button to see or change its function. Hold **Start** for 2 s to leave |
 
 Saving the settings closes the game so they take effect.
+
+**TV margin:** `margem=` in `GOFiOS/config.txt` sets how far (0 to 10, in % of each side) the HUD, the radar frame and
+the menu buttons stay from the screen edges. The default is 5 on TVs and 0 on phones. If the radar lines still touch
+the edges of your TV, raise it; if there is too much empty space, lower it. On phones keep it at 0: the touch areas of
+the on-screen controls don't follow the margin.
 
 Controls
 ----------------
@@ -132,7 +143,7 @@ Known limitations
 
 - OpenFeint, online leaderboards and "More Games" do not work (they are hidden).
 - In 1.1.6, credits cannot be bought; the game behaves like 1.1.5.
-- Mainly tested on a 20:9 screen; other screen shapes may show small layout differences.
+- Mainly tested on a 20:9 phone screen and a 16:9 TV; other screen shapes may show small layout differences.
 
 Reporting bugs
 ----------------

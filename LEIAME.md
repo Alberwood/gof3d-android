@@ -1,7 +1,7 @@
 <h1 align="center">Galaxy on Fire 3D · Android</h1>
 
 <p align="center">
-  O clássico jogo de nave do iPhone, rodando nativamente em celulares e tablets Android.
+  O clássico jogo de nave do iPhone, rodando nativamente em celulares, tablets e Android TV.
 </p>
 
 <p align="center">
@@ -49,10 +49,16 @@ Recursos
 - Capturas de tela por um atalho no controle.
 - Funciona em aparelhos que só rodam apps de 64 bits, como os Samsung e Pixel mais recentes.
 
+### Android TV
+- Aparece na tela inicial da TV com banner próprio e é jogado com controle.
+- O HUD, a moldura do radar e os botões dos menus ficam afastados das bordas, para que TVs que cortam a imagem não os
+  escondam. O fundo continua ocupando a tela toda. Veja `margem` em [Configurações](#configurações).
+- Segurar o **Select** por 2 segundos abre a tela de configurações.
+
 Requisitos
 ----------------
 
-- Android 8.0 ou mais novo, aparelho ARM (32 ou 64 bits).
+- Android 8.0 ou mais novo, aparelho ARM (32 ou 64 bits), ou Android TV 8.0 ou mais novo.
 - Cerca de 60 MB livres para o IPA e o jogo extraído.
 - A sua própria cópia do jogo: o **`.ipa`** de iPhone/iPod do Galaxy on Fire 3D, versão **1.1.5** ou **1.1.6**, decriptado.
 
@@ -69,7 +75,7 @@ Instalação
 Configurações
 ----------------
 
-**Toque longo no ícone do app → Configurações.**
+**Toque longo no ícone do app → Configurações**, ou segure o **Select** do controle por 2 segundos.
 
 | Opção | O que faz |
 |---|---|
@@ -78,6 +84,11 @@ Configurações
 | Mapear botões | Mostra o controle conectado; aperte um botão para ver ou trocar a função dele. Segure **Start** por 2 s para sair |
 
 Ao salvar as configurações, o jogo fecha para aplicá-las.
+
+**Margem da TV:** `margem=` no `GOFiOS/config.txt` define quanto (de 0 a 10, em % de cada lado) o HUD, a moldura do
+radar e os botões dos menus ficam afastados das bordas. O padrão é 5 nas TVs e 0 nos celulares. Se as linhas do radar
+ainda encostarem nas bordas da sua TV, aumente; se sobrar espaço demais, diminua. No celular, mantenha 0: a área de
+toque dos controles na tela não acompanha a margem.
 
 Controles
 ----------------
@@ -132,7 +143,7 @@ Limitações conhecidas
 
 - OpenFeint, placares online e "More Games" não funcionam (ficam escondidos).
 - Na 1.1.6 não é possível comprar créditos; o jogo se comporta como a 1.1.5.
-- Testado principalmente numa tela 20:9; telas com outro formato podem ter pequenas diferenças de layout.
+- Testado principalmente numa tela de celular 20:9 e numa TV 16:9; telas com outro formato podem ter pequenas diferenças de layout.
 
 Relatando problemas
 ----------------
